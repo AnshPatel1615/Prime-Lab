@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 
-const BASE_URL = (process.env.SITE_URL || "https://primepathologylab.com").replace(/\/$/, "");
+const BASE_URL = (process.env.SITE_URL || "https://prime-lab-ten.vercel.app").replace(/\/$/, "");
 
 interface SitemapEntry {
   path: string;
